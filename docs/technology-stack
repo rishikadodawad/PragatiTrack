@@ -1,0 +1,25 @@
+# PragatiTrack – Technology Stack
+
+## Programming Language
+- Python
+
+## Backend Framework
+- FastAPI
+
+## Server
+- Uvicorn
+
+## Data Management
+- Structured trainee, training, certification and employment records.
+
+## Analytics
+- Employment retention analysis
+- Salary progression tracking
+- Skill-gap analysis
+- Outcome reporting
+
+## Platform
+- Web-based application with a dashboard.
+
+## Development Status
+The above technologies represent the proposed technical stack. The source-code implementation is pending.
