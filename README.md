@@ -1,8 +1,6 @@
-PragatiTrack – SIH 2026
+PragatiTrack 
 
 Longitudinal Skilling & Employment Outcome Intelligence
-
-PragatiTrack is a proposed platform developed under Smart India Hackathon 2026 by Team CyberNex.
 
 Problem Statement
 
@@ -36,9 +34,6 @@ Implementation Workflow
 Team
 
 Team PragatiTrack
-
-Smart India Hackathon 2026
-Problem Statement ID: SIH26135
 
 Project Status
 
