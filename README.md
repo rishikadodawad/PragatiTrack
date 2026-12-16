@@ -1,0 +1,49 @@
+PragatiTrack – SIH 2026
+
+Longitudinal Skilling & Employment Outcome Intelligence
+
+PragatiTrack is a proposed platform developed under Smart India Hackathon 2026 by Team CyberNex.
+
+Problem Statement
+
+Tracking employment outcomes after training and certification is challenging. PragatiTrack aims to connect trainee records, training, certification, placement and post-placement employment outcomes in one platform.
+
+Key Features
+
+* Centralized trainee registry
+* Training and certification tracking
+* Placement and employer verification
+* 30, 90, 180 and 365-day employment follow-ups
+* Employment retention and salary progression analytics
+* Skill-gap analysis based on industry demand
+
+Technical Approach
+
+* Application: Web-based dashboard and trainee registry
+* Backend: Python, FastAPI and Uvicorn
+* Data: Structured trainee and employment outcome records
+* Analytics: Outcome KPIs, retention curves, salary trajectories and skill-gap analysis
+
+Implementation Workflow
+
+1. Trainee registration and consent.
+2. Training and certification records.
+3. Placement and employer verification.
+4. Longitudinal employment follow-ups.
+5. Outcome and retention analytics.
+6. Skill-gap insights and recommendations.
+
+Team
+
+Team PragatiTrack
+
+Smart India Hackathon 2026
+Problem Statement ID: SIH26135
+
+Project Status
+
+This repository currently contains project documentation and presentation materials. Source-code implementation and further development are pending.
+
+Note
+
+Any demonstration metrics are based on a synthetic demo dataset and should not be interpreted as real-world employment outcomes.
