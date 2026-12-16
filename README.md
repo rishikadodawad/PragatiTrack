@@ -42,3 +42,25 @@ This repository currently contains project documentation and presentation materi
 Note
 
 Any demonstration metrics are based on a synthetic demo dataset and should not be interpreted as real-world employment outcomes.
+
+
+## Project Documentation
+
+Explore the different aspects of PragatiTrack:
+
+1. [Problem Statement](docs/problem-statement.md)
+2. [Project Overview](docs/project-overview.md)
+3. [Key Features](docs/key-features.md)
+4. [Technical Approach](docs/technical-approach.md)
+5. [Technology Stack](docs/technology-stack.md)
+6. [System Workflow](docs/system-workflow.md)
+7. [Implementation Plan](docs/implementation-plan.md)
+8. [Future Scope](docs/future-scope.md)
+
+## Project Presentation
+
+See the presentation file in the `presentation` folder.
+
+## Project Status
+
+This repository currently contains the project presentation and documentation. Source-code implementation is pending.
